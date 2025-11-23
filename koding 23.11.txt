@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>HINSYUGAR BAKERY</title>
+  <style>
+    body {
+      background-color: #EBDCCB; /* pastel brown */
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      background-color: #D8BFAA;
+      color: #5A3E36;
+      padding: 20px;
+      margin: 0;
+      border-radius: 0 0 20px 20px;
+    }
+
+
+   .hero  {
+position:relative;
+width:100%
+      }
+
+    .hero img {
+width:100%;
+height: 300px;
+object-fit: cover;
+border-radius:0 0 20px 20px;
+    }
+
+   #tagline {
+font-style: italic;
+color:#5A3E36;
+font-size:20px;
+margin-top: 5px;
+   }
+
+    img {
+      width: 300px;
+      height: 200px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+
+    .menu {
+      margin-top: 30px;
+    }
+
+    .kad {
+      display: inline-block;
+      background-color: #FFF8F3;
+      padding: 15px;
+      margin: 10px;
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .kad img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      background-color: #D8BFAA;
+      border: none;
+      padding: 8px 12px;
+      margin-top: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #C9A98C;
+    }
+
+    .language {
+      margin: 20px;
+    }
+
+  </style>
+</head>
+<body>
+<br>
+<div class="hero">
+         <img src="d0c51de896e0cdca17776fda9afd6751.jpg" alt="Kedai HINSYUGAR Bakery">
+</div>
+  <h1 id="tajuk">🍞 HINSYUGAR BAKERY 🍞</h1>
+         <p style="color:#5A3E36;
+	       font-size:28px;
+	       text-align:center;
+	       font-weight:bold;
+	       text-shadow:1px 1px 0 #D8BFAA;">
+          Maniskan Hidup Anda✨
+</p>
+
+<div style="margin-top:20px;">
+	<button onclick="tukarMenu('MAKANAN')">MAKANAN</button>
+	<button onclick="tukarMenu('MINUMAN')">MINUMAN</button>
+</div>
+
+ <div id ="MAKANAN" class="menu">
+    <div class="kad">
+      <img src="Brownie-Recipe-with-Cocoa-Powder.jpg" alt="Brownie Cocoa Powder" >
+      <h3 id="nama1"> Chocolate Brownies </h3>
+      <p id="harga1">RM12.00</p>
+      <button onclick="tambah(12)">Order </button>
+      <button onclick="kurang(12)">Batal </button>
+    </div>
+
+ <div class="kad">
+      <img src="241f40cdb81ee38b3d1e87a593c5ace7.jpg" alt="Tiramisu">
+      <h3 id="nama3">Tiramisu</h3>
+      <p id="harga3">RM16.00</p>
+      <button onclick="tambah(16)">Order</button>
+      <button onclick="kurang(16)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="be8421282ea001c340114988eac76af2.jpg" alt="Strawberry Trifle">
+      <h3 id="nama8">Strawberry Trifle</h3>
+      <p id="harga8">RM12.00</p>
+      <button onclick="tambah(12)">Order</button>
+      <button onclick="kurang(12)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="Banana-Pancakes-Blog-1.jpg" alt="Banana Pancake">
+      <h3 id="nama9">Banana Pancake</h3>
+      <p id="harga9">RM10.00</p>
+      <button onclick="tambah(10)">Order</button>
+      <button onclick="kurang(10)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="https://i.pinimg.com/1200x/6d/79/2c/6d792c2f2c8f61cc30a61097035ccd32.jpg" alt="Strawberry Cheesecake">
+      <h3 id="nama12">Strawberry Cheesecake</h3>
+      <p id="harga12">RM16.00</p>
+      <button onclick="tambah(16)">Order</button>
+      <button onclick="kurang(16)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="43819786d045479f1bda5372e4b80db2.jpg" alt="Red Velvet Cake">
+      <h3 id="nama2">Red Velvet Cake</h3>
+      <p id="harga2">RM18.00</p>
+      <button onclick="tambah(18)">Order</button>
+      <button onclick="kurang(18)">Batal</button>
+    </div>
+
+    <div class="kad">
+      <img src="211026bbf97da005a6f714917bd4bca0.jpg" alt="Cream Puff">
+      <h3 id="nama2">Cream Puff</h3>
+      <p id="harga2">RM4.00</p>
+      <button onclick="tambah(4)">Order</button>
+      <button onclick="kurang(4)">Batal</button>
+    </div>
+
+   <div class="kad">
+      <img src="9afe41dfe187ba92b7c350286f3bb6b3.jpg" alt="Macaron">
+      <h3 id="nama4">Macaron</h3>
+      <p id="harga4">RM4.00</p>
+      <button onclick="tambah(4)">Order</button>
+      <button onclick="kurang(4)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="Soft_Chocolate_Chip_Cookies.jpg" alt="Soft Cookies">
+      <h3 id="nama5">Soft Cookies</h3>
+      <p id="harga5">RM6.00</p>
+      <button onclick="tambah(6)">Order</button>
+      <button onclick="kurang(6)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="eggless-brownnie-mousse-trifle.jpg" alt="Brownie Mousse">
+      <h3 id="nama6">Brownie Mousse Trifle</h3>
+      <p id="harga6">RM15.00</p>
+      <button onclick="tambah(15)">Order</button>
+      <button onclick="kurang(15)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="Strawberry-Sundae-square.jpg" alt="Strawberry Sundae">
+      <h3 id="nama7">Strawberry Sundae</h3>
+      <p id="harga7">RM8.00</p>
+      <button onclick="tambah(8)">Order</button>
+      <button onclick="kurang(8)">Batal</button>
+    </div>
+<div class="kad">
+      <img src="f58f6d317beaedef74541e364af4c945.jpg" alt="Chocolate Swiss Roll">
+      <h3 id="nama2">Chocolate Swiss Roll</h3>
+      <p id="harga2">RM8.00</p>
+      <button onclick="tambah(8)">Order</button>
+      <button onclick="kurang(8)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="70626eec1570f1bdf1b06cef581b1d03.jpg" alt="Pandan Swiss Roll">
+      <h3 id="nama2">Pandan Swiss Roll</h3>
+      <p id="harga2">RM8.00</p>
+      <button onclick="tambah(8)">Order</button>
+      <button onclick="kurang(8)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="how-to-make-smores-recipe-card-2-330x330.jpg" alt="S'mores">
+      <h3 id="nama10">S'mores</h3>
+      <p id="harga10">RM8.00</p>
+      <button onclick="tambah(8)">Order</button>
+      <button onclick="kurang(8)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="6087135111880051584.jpg" alt="Pistachio Croissant">
+      <h3 id="nama11">Pistachio Croissant</h3>
+      <p id="harga11">RM14.00</p>
+      <button onclick="tambah(14)">Order</button>
+      <button onclick="kurang(14)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="1935b0305893c2676c49b60aa0766f37.jpg" alt="Chocolate Donut">
+      <h3 id="nama13">Chocolate Donut</h3>
+      <p id="harga13">RM3.00</p>
+      <button onclick="tambah(3)">Order</button>
+      <button onclick="kurang(3)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="d8ca860da0f9caabea1b8cf4f660ae5e.jpg" alt="Strawberry Donut">
+      <h3 id="nama14">Strawberry Donut</h3>
+      <p id="harga14">RM3.00</p>
+      <button onclick="tambah(3)">Order</button>
+      <button onclick="kurang(3)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="2c302496197d48115f20a161aa49a9ea.jpg" alt="Moist Cake ">
+      <h3 id="nama14">Moist Cake</h3>
+      <p id="harga14">RM14.00</p>
+      <button onclick="tambah(14)">Order</button>
+      <button onclick="kurang(14)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="a027d70fb4c5e70e94fb86d4cf67a2f7.jpg" alt="Lava Cake">
+      <h3 id="nama14">Lava Cake</h3>
+      <p id="harga14">RM8.00</p>
+      <button onclick="tambah(8)">Order</button>
+      <button onclick="kurang(8)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="d19b21569aea9be5c1fda930ca9c9915.jpg" alt="Kek Tapak Kuda Mini">
+      <h3 id="nama14">Kek Tapak Kuda Mini</h3>
+      <p id="harga14">RM5.00</p>
+      <button onclick="tambah(5)">Order</button>
+      <button onclick="kurang(5)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="23cc176e7e967058152d2dcb51a5f7fc.jpg" alt="Churros">
+      <h3 id="nama14">Churros</h3>
+      <p id="harga14">RM7.00</p>
+      <button onclick="tambah(7)">Order</button>
+      <button onclick="kurang(7)">Batal</button>
+    </div>
+
+ <div class="kad">
+      <img src="142f8e7bac3a8c9eec7b39d5a893c8a6.jpg" alt="Coklat kunafa">
+      <h3 id="nama2">Dubai Chocolate Strawberry</h3>
+      <p id="harga2">RM20.00</p>
+      <button onclick="tambah(20)">Order</button>
+      <button onclick="kurang(20)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="9aa74f674a74e08738351e4b98aa6019.jpg" alt="mangga crepe">
+      <h3 id="nama2">Mango Crepe</h3>
+      <p id="harga2">RM3.00</p>
+      <button onclick="tambah(3)">Order</button>
+      <button onclick="kurang(3)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="f498e82dd717ebda5fb5c78f3d575dcc.jpg" alt="durian crepe">
+      <h3 id="nama2">Durian Crepe</h3>
+      <p id="harga2">RM4.00</p>
+      <button onclick="tambah(4)">Order</button>
+      <button onclick="kurang(4)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="acdc5b595cde1f6cd552c5b894612f81.jpg" alt="Chocolate Bomboloni">
+      <h3 id="nama2">Chocolate bomboloni</h3>
+      <p id="harga2">RM4.50</p>
+      <button onclick="tambah(4.50)">Order</button>
+      <button onclick="kurang(4.50)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="6c002d5e5952450c206b4378680ddd28.jpg" alt="Raspberry Bomboloni">
+      <h3 id="nama2">Raspberry bomboloni</h3>
+      <p id="harga2">RM5.00</p>
+      <button onclick="tambah(5)">Order</button>
+      <button onclick="kurang(5)">Batal</button>
+    </div>
+
+  <div class="kad">
+      <img src="https://i.pinimg.com/1200x/46/9c/c8/469cc8ae245699cdaa00b17635bb3449.jpg" alt="Manggo Pudding" >
+      <h3 id="nama1">Manggo pudding</h3>
+      <p id="harga1">RM4.50</p>
+      <button onclick="tambah(4.50)">Order </button>
+      <button onclick="kurang(4.50)">Batal </button>
+    </div>
+
+ <div class="kad">
+      <img src="f02ab54a3ac2a5399afce7250c2b5e6a.jpg" alt="Strawberry Cheesetart" >
+      <h3 id="nama1">Strawberry Cheesetart</h3>
+      <p id="harga1">RM4.00</p>
+      <button onclick="tambah(4)">Order </button>
+      <button onclick="kurang(4)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="87c3dcf74f366e12b64f561d6ed32b75.jpg" alt="Blueberry Cheesetart" >
+      <h3 id="nama1">Blueberry Cheesetart</h3>
+      <p id="harga1">RM4.00</p>
+      <button onclick="tambah(4)">Order </button>
+      <button onclick="kurang(4)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="e431b878aaee14252990fa2805fb2c3e.jpg" alt="oreo cupcake" >
+      <h3 id="nama1">Chocolate Cupcake</h3>
+      <p id="harga1">RM4.00</p>
+      <button onclick="tambah(4)">Order </button>
+      <button onclick="kurang(4)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="cc4ab38fc37ca9e3fc170d8ba4b9700e.jpg" alt="blackforest cupcake" >
+      <h3 id="nama1">Blackforest Cupcake</h3>
+      <p id="harga1">RM5.00</p>
+      <button onclick="tambah(5)">Order </button>
+      <button onclick="kurang(5)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="bc6c7f4fd79d50c0df8dab18aa7d40f2.jpg" alt="waffle" >
+      <h3 id="nama1">Waffle</h3>
+      <p id="harga1">RM7.00</p>
+      <button onclick="tambah(7)">Order </button>
+      <button onclick="kurang(7)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="eea93c562f1a030f18728a76dad12650.jpg" alt="strawberry sandwich" >
+      <h3 id="nama1">Strawberry Sandwich</h3>
+      <p id="harga1">RM5.00</p>
+      <button onclick="tambah(5)">Order </button>
+      <button onclick="kurang(5)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="0d1644260faa0c6696c2dcfd52cd2dc3.jpg" alt="manggo sandwich" >
+      <h3 id="nama1">Manggo Sandwich</h3>
+      <p id="harga1">RM5.00</p>
+      <button onclick="tambah(5)">Order </button>
+      <button onclick="kurang(5)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="6b5fcb73be473289b20f97f4c1795b74.jpg" alt="tanghulu" >
+      <h3 id="nama1">Tanghulu</h3>
+      <p id="harga1">RM3.00</p>
+      <button onclick="tambah(3)">Order </button>
+      <button onclick="kurang(3)">Batal </button>
+    </div>
+
+
+</div>
+
+ <div id ="MINUMAN" class="menu">
+<div class="kad">
+      <img src="5219ff14885a19c904f73f5f30bac913.jpg" alt=" Fruity Cocktail" >
+      <h3 id="nama1">Fruity Cocktail</h3>
+      <p id="harga1">RM8.50</p>
+      <button onclick="tambah(8)">Order </button>
+      <button onclick="kurang(8)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="6093774345340652645.jpg" alt="lemonade" >
+      <h3 id="nama1">Lemonade</h3>
+      <p id="harga1">RM6.00</p>
+      <button onclick="tambah(6)">Order </button>
+      <button onclick="kurang(6)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="6093774345340652649.jpg" alt="Black coffe" >
+      <h3 id="nama1">Black Coffee</h3>
+      <p id="harga1">RM8.00</p>
+      <button onclick="tambah(8)">Order </button>
+      <button onclick="kurang(8)">Batal </button>
+    </div>
+
+<div class="kad">
+      <img src="6093774345340652648.jpg" alt="Mocha Cappucino" >
+      <h3 id="nama1">Mocha Cappucino</h3>
+      <p id="harga1">RM8.00</p>
+      <button onclick="tambah(8)">Order </button>
+      <button onclick="kurang(8)">Batal </button>
+ </div>
+
+<div class="kad">
+      <img src="https://i.pinimg.com/1200x/a8/17/ed/a817edb2bcba183060f262af34b4ba11.jpg" alt="Ice Cream Soda" >
+      <h3 id="nama1">Ice Cream Soda</h3>
+      <p id="harga1">RM6.50</p>
+      <button onclick="tambah(6.50)">Order </button>
+      <button onclick="kurang(6.50)">Batal </button>
+ </div>
+
+<div class="kad">
+      <img src="6093774345340652652.jpg" alt="Chocolate coffe" >
+      <h3 id="nama1">Chocolate Coffee</h3>
+      <p id="harga1">RM13.00</p>
+      <button onclick="tambah(13)">Order </button>
+      <button onclick="kurang(13)">Batal </button>
+ </div>
+
+<div class="kad">
+      <img src="6093774345340652653.jpg" alt="Latte Macchiato" >
+      <h3 id="nama1">Latte Macchiato</h3>
+      <p id="harga1">RM13.00</p>
+      <button onclick="tambah(13)">Order </button>
+      <button onclick="kurang(13)">Batal </button>
+ </div>
+
+<div class="kad">
+      <img src="40cf974072253b2e07bcabe24321c393.jpg" alt="Cendol">
+      <h3 id="nama14">Cendol</h3>
+      <p id="harga14">RM4.50</p>
+      <button onclick="tambah(4.50)">Order</button>
+      <button onclick="kurang(4.50)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="a0b2b7a9da93093cba66423fb397c938.jpg" alt="Smoothie Strawberry">
+      <h3 id="nama14">Smoothie Strawberry</h3>
+      <p id="harga14">RM10.00</p>
+      <button onclick="tambah(10)">Order</button>
+      <button onclick="kurang(10)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="c4647018aeca74390d34660c5df79d86.jpg" alt="Smoothie Mangga">
+      <h3 id="nama14">Smoothie Mangga</h3>
+      <p id="harga14">RM10.00</p>
+      <button onclick="tambah(10)">Order</button>
+      <button onclick="kurang(10)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="11a5bbd03076c6c77d8cc2ab15f65496.jpg" alt="Matcha Latte">
+      <h3 id="nama14">Matcha Latte</h3>
+      <p id="harga14">RM8.00</p>
+      <button onclick="tambah(8)">Order</button>
+      <button onclick="kurang(8)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="979929ef35faa401c9f414cb0dc68d6a.jpg" alt=" Creamy Manggo sago">
+      <h3 id="nama14">Manggo Sago</h3>
+      <p id="harga14">RM7.00</p>
+      <button onclick="tambah(7)">Order</button>
+      <button onclick="kurang(7)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="250f161e76b0473a8e33d319626cc229.jpg" alt="Coconut Shake">
+      <h3 id="nama14">Coconut Shake</h3>
+      <p id="harga14">RM6.00</p>
+      <button onclick="tambah(6)">Order</button>
+      <button onclick="kurang(6)">Batal</button>
+    </div>
+
+<div class="kad">
+      <img src="536c40ec6c565a6909167fabc71c864f.jpg" alt="Strawberry sago">
+      <h3 id="nama14">Strawberry Sago</h3>
+      <p id="harga14">RM7.00</p>
+      <button onclick="tambah(7)">Order</button>
+      <button onclick="kurang(7)">Batal</button>
+    </div>
+</div>
+
+<p id="total">Jumlah keseluruhan: RM 0.00</p>
+<button onclick="bayar()" style="background-color:#C9A98C; padding:10px 20px; margin-top:20px; border-radius:5px; font-weight:bold;">
+  	Bayar
+	</button>
+<script>
+	let jumlah = 0;
+	function tambah(harga){
+	jumlah += harga;
+	document.getElementById("total").innerHTML = "Jumlah keseluruhan: RM " + jumlah.toFixed(2);
+	}
+
+	function bayar(){
+	   if(jumlah > 0){
+	      let nama = prompt("Sila masukkan nama anda:");
+	      let alamat = prompt("Sila masukkan alamat rumah:");
+	      let telefon = prompt("Sila masukkan nombor telefon:");
+
+	      if(nama && alamat && telefon){
+	         alert("Terima Kasih" + nama + "!\nJumlah akhir: RM " + jumlah.toFixed(2) +
+	                   "\nAlamat:" + alamat +
+	                   "\nNo Telefon: " + telefon);
+
+	   jumlah = 0;
+	document.getElementById("total").innerHTML = "Jumlah keseluruhan: RM 0.00";
+	} else{
+	  alert("Sila isi semua maklumat!");
+	}
+	} else{
+	  alert("Sila pilih makanan dahulu!");
+	}
+	}
+function kurang(harga){
+    jumlah -= harga;
+    if(jumlah < 0) jumlah = 0; // elak nilai negatif
+    document.getElementById("total").innerHTML = "Jumlah keseluruhan: RM " + jumlah.toFixed(2);
+}
+
+
+function tukarMenu(menu) {
+document.getElementById("MAKANAN").style.display = ( menu === 'MAKANAN' ) ? 'block' : 'none';
+document.getElementById("MINUMAN").style.display = ( menu === 'MINUMAN' ) ? 'block' : 'none';	
+}
+</script>
+
+<footer style="background-color:#D8BFAA; padding:15px; margin-top:30px; border-radius:20px 20px 0 0; color:#5A3E36;">
+
+<p style="color:#5A3E36; font-size:18px font-weight:bold;">
+Hubungi kami: 011-345987 | Email: info@hinsyugar.com
+</p>
+
+<img src="0f4ff36a7da29fb515e53f6d7c867aca.jpg"
+alt="Footer Banner"
+style="width:100%; height: auto; display: block; border-radius: 20px 20px 0 0;">
+
+<div style="position: absolute; top: 10%; left: 50%; transform: translateX(-50%);
+text-align: center; color: #5A3E36; width: 90%;">
+
+<p style="color:#5A3E36; font-weight:bold; margin-top:10px; font-size:20px;">
+</p>
+</div>
+
+
+</footer>
+
+</body>
+</html>
